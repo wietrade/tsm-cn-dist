@@ -1,0 +1,86 @@
+{
+  "generatedAt": "2026-12-12T06:04:33Z",
+  "addons": [
+    {
+      "id": "TSM_CNScan",
+      "title": "TSM CN 扫描 + 数据桥",
+      "required": true,
+      "latest": "2.6.2",
+      "minSupported": "1.0.0",
+      "downloadUrl": "https://www1.nowhub.org/addons/TSM_CNScan-2.6.2.zip",
+      "sha256": "f2a711c063aac247b9ffe48f796212f88df68184444b335dbff2387c6b224c19",
+      "size": 56074,
+      "source": "site",
+      "files": [
+        {
+          "version": "2.0.0",
+          "file": "TSM_CNScan-2.0.0.zip",
+          "sha256": "f49bcabba43cad6f7cfc7beb08db9f7392b72352ee595089f432d9fdecbabf03",
+          "size": 4299,
+          "url": "https://www1.nowhub.org/addons/TSM_CNScan-2.0.0.zip"
+        },
+        {
+          "version": "2.2.1",
+          "file": "TSM_CNScan-2.2.1.zip",
+          "sha256": "b1d3b64757863a07944cc578c72a897f35b38322d3bec0137c0205306bf8770d",
+          "size": 12695,
+          "url": "https://www1.nowhub.org/addons/TSM_CNScan-2.2.1.zip"
+        },
+        {
+          "version": "2.3.2",
+          "file": "TSM_CNScan-2.3.2.zip",
+          "sha256": "304b3a27d311ee2d8e84f240bb642b90f0ac9eeeb7637655c929b5270c129aee",
+          "size": 20415,
+          "url": "https://www1.nowhub.org/addons/TSM_CNScan-2.3.2.zip"
+        },
+        {
+          "version": "2.3.3",
+          "file": "TSM_CNScan-2.3.3.zip",
+          "sha256": "405843830a9990f51f2957c488aa5d71df07dd32d217d70410dc99188e29066e",
+          "size": 21030,
+          "url": "https://www1.nowhub.org/addons/TSM_CNScan-2.3.3.zip"
+        },
+        {
+          "version": "2.3.4",
+          "file": "TSM_CNScan-2.3.4.zip",
+          "sha256": "c77300ef02f55bc36dcd44404dfcf3a9b15db279f4c026e8c6c324da06af57f6",
+          "size": 21009,
+          "url": "https://www1.nowhub.org/addons/TSM_CNScan-2.3.4.zip"
+        },
+        {
+          "version": "2.3.5",
+          "file": "TSM_CNScan-2.3.5.zip",
+          "sha256": "dec8ce97b6e60f38b90e96a45c26bf5173f0c97f70705ee47103bfed7c3d4564",
+          "size": 21469,
+          "url": "https://www1.nowhub.org/addons/TSM_CNScan-2.3.5.zip"
+        },
+        {
+          "version": "2.3.6",
+          "file": "TSM_CNScan-2.3.6.zip",
+          "sha256": "3de022dfadf0b09b06d6268914a1532ad11bc6d21346339ac999e966153ccc58",
+          "size": 21690,
+          "url": "https://www1.nowhub.org/addons/TSM_CNScan-2.3.6.zip"
+        },
+        {
+          "version": "2.6.2",
+          "file": "TSM_CNScan-2.6.2.zip",
+          "sha256": "f2a711c063aac247b9ffe48f796212f88df68184444b335dbff2387c6b224c19",
+          "size": 56074,
+          "url": "https://www1.nowhub.org/addons/TSM_CNScan-2.6.2.zip"
+        }
+      ]
+    },
+    {
+      "id": "TradeSkillMaster",
+      "title": "TradeSkillMaster",
+      "required": true,
+      "latest": "4.15.12",
+      "minSupported": null,
+      "downloadUrl": "https://mediafilez.forgecdn.net/files/10038/686/TradeSkillMaster.zip",
+      "sha256": "6144874e1d94d88eeecc83aedeae614794cd2110de97f255c0f664bf360ff2f7",
+      "size": 2889571,
+      "source": "curseforge",
+      "files": []
+    }
+  ]
+}

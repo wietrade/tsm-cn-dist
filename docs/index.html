@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TSM CN · 拍卖行数据同步</title>
+<style>
+  :root{
+    --bg:#161c1c; --card:#1d2524; --line:#434949; --text:#ecf4f3; --dim:#9db0ae;
+    --accent:#4fb0a5; --accent-dim:#2f6f68;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; min-height:100vh; background:var(--bg); color:var(--text);
+    font:15px/1.7 "Segoe UI","Microsoft YaHei",system-ui,sans-serif;
+    display:flex; align-items:center; justify-content:center; padding:32px 16px;
+  }
+  .wrap{width:100%; max-width:720px}
+  .card{
+    background:var(--card); border:1px solid var(--line); border-radius:10px;
+    padding:28px 30px; box-shadow:0 12px 40px rgba(0,0,0,.45);
+  }
+  h1{margin:0 0 4px; font-size:24px; letter-spacing:.5px}
+  h1 small{font-size:13px; color:var(--dim); font-weight:400; margin-left:8px}
+  .lead{margin:0 0 22px; color:var(--dim)}
+  .ver{
+    display:inline-block; font-size:12px; color:var(--accent);
+    border:1px solid var(--accent-dim); border-radius:999px; padding:1px 10px; margin-left:6px;
+  }
+  .actions{display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin-bottom:22px}
+  .btn{
+    display:inline-flex; align-items:center; gap:8px; height:38px; padding:0 20px;
+    border-radius:5px; border:1px solid var(--accent-dim); background:var(--accent-dim);
+    color:#eaf7f5; text-decoration:none; font-size:14px; transition:.15s;
+  }
+  .btn:hover{background:var(--accent); border-color:var(--accent)}
+  .btn.ghost{background:transparent; border-color:var(--line); color:var(--dim)}
+  .btn.ghost:hover{border-color:var(--accent-dim); color:var(--text)}
+  ol{margin:0; padding-left:20px; color:var(--dim)}
+  ol li{margin:8px 0}
+  ol b{color:var(--text); font-weight:600}
+  code{
+    background:#111616; border:1px solid var(--line); border-radius:4px;
+    padding:1px 6px; font:13px/1.5 Consolas,monospace; color:var(--accent);
+  }
+  .foot{margin-top:22px; padding-top:14px; border-top:1px solid var(--line); font-size:13px; color:var(--dim)}
+  .foot a{color:var(--accent); text-decoration:none}
+  .foot a:hover{text-decoration:underline}
+  .err{color:#e08a7a; font-size:13px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="card">
+    <h1>TSM CN <small>拍卖行数据同步</small><span class="ver" id="ver">v—</span></h1>
+    <p class="lead">安装桌面程序后，游戏内插件扫描到的行情会自动上传、聚合并回写到官方 TradeSkillMaster，价格数据全服共享。</p>
+
+    <div class="actions">
+      <a class="btn" id="dl" href="https://github.com/wietrade/tsm-cn/releases/latest">下载 Windows 版</a>
+      <a class="btn ghost" id="gh" href="https://github.com/wietrade/tsm-cn/releases/latest" target="_blank" rel="noopener">其他平台 / 历史版本</a>
+    </div>
+
+    <ol>
+      <li>下载并安装 <b>TSM CN 应用</b>（用户级安装，不需要管理员权限，会自动更新）。</li>
+      <li>打开应用，确认它已找到你的游戏目录；插件和数据由应用自动下发，<b>不用手动装插件</b>。</li>
+      <li>进入游戏，在拍卖行执行一次全量扫描：输入 <code>/cnscan scan</code>。</li>
+      <li>扫描完成后行情会同步到服务器，价格在几分钟内出现在 TSM 界面里。</li>
+    </ol>
+
+    <div class="foot">
+      安装包镜像：<a id="mirror" href="https://api-tsmcn.nowhub.org/api/v1/app/update">api-tsmcn.nowhub.org</a>
+      · 备用站点：<a href="https://wietrade.github.io/tsm-cn/">wietrade.github.io/tsm-cn</a>
+      <div class="err" id="err"></div>
+    </div>
+  </div>
+</div>
+<script>
+(function () {
+  var PRIMARY = 'https://www1.nowhub.org/update.json';
+  var FALLBACK = './update.json';
+  var dl = document.getElementById('dl');
+  var ver = document.getElementById('ver');
+  var gh = document.getElementById('gh');
+  var err = document.getElementById('err');
+
+  function pickName(url) {
+    try { return decodeURIComponent(new URL(url).pathname.split('/').pop()); } catch (e) { return ''; }
+  }
+
+  function apply(m) {
+    if (!m || !m.downloads) return false;
+    var win = m.downloads.windows;
+    if (!win) return false;
+    if (m.latest) ver.textContent = 'v' + m.latest;
+    dl.href = win;
+    var name = pickName(win);
+    var m = /_(\d+\.\d+\.\d+)_/.exec(name);
+    dl.textContent = m ? '下载 Windows 版 v' + m[1] : '下载 Windows 版';
+    if (m) ver.textContent = 'v' + m[1];
+    if (m.releaseUrl) gh.href = m.releaseUrl;
+    return true;
+  }
+
+  function load(url, next) {
+    fetch(url, { cache: 'no-store' })
+      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .then(function (m) { if (!apply(m) && next) next(); })
+      .catch(function (e) { if (next) next(); else err.textContent = '读取版本信息失败：' + e.message; });
+  }
+
+  // 主源是 GitHub Pages 自定义域名，失败再退回本站清单（github.io）
+  load(PRIMARY, function () { load(FALLBACK, null); });
+})();
+</script>
+</body>
+</html>
