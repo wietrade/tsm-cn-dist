@@ -1,26 +1,26 @@
 {
-  "latest": "1.4.18",
+  "latest": "1.4.19",
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-11",
+  "publishedAt": "2026-12-12",
   "releaseUrl": "https://www1.nowhub.org/",
   "notes": "自动更新清单迁移到独立发布仓库；下载与清单不再依赖源码仓库",
   "downloads": {
-    "windows": "https://www1.nowhub.org/files/1.4.18/TSM.CN.App_1.4.18_x64-setup.exe",
-    "macos": "https://www1.nowhub.org/files/1.4.18/TSM.CN.App_1.4.18_aarch64.dmg",
-    "linux": "https://api-tsmcn.nowhub.org/app/TSM.CN.App_1.4.18_amd64.AppImage"
+    "windows": "https://github.com/wietrade/tsm-cn-dist/releases/download/app-v1.4.19/TSM.CN.App_1.4.19_x64-setup.exe",
+    "macos": "https://github.com/wietrade/tsm-cn-dist/releases/download/app-v1.4.19/TSM.CN.App_1.4.19_aarch64.dmg",
+    "linux": "https://github.com/wietrade/tsm-cn-dist/releases/download/app-v1.4.19/TSM.CN.App_1.4.19_amd64.AppImage"
   },
   "assets": {
-    "TSM.CN.App_1.4.18_x64-setup.exe": {
-      "sha256": "1f85fde19894150155130670c6e72475e185696df411da1e6946e6c1f2e81ae5",
-      "size": 2487946
+    "TSM.CN.App_1.4.19_x64-setup.exe": {
+      "sha256": "80a9af3e4a321cba113e7147523ff16caa03632dbefc2684fe23c318e8151540",
+      "size": 2496108
     },
-    "TSM.CN.App_1.4.18_aarch64.dmg": {
-      "sha256": "6a891be304175031731522c610e17d0b3dee556d884e8fefb31778bbe234a120",
-      "size": 3204884
+    "TSM.CN.App_1.4.19_aarch64.dmg": {
+      "sha256": "77fffe4d872f82b508fb5f8749eeec88b4198b1d30c70999d6afae5e1501fa89",
+      "size": 3216333
     },
-    "TSM.CN.App_1.4.18_amd64.AppImage": {
-      "sha256": "fb5f2d04eaeff053c5f0da6406bb1ff0f119d0865b2b43bfc4996ec3e375853e",
-      "size": 82586104
+    "TSM.CN.App_1.4.19_amd64.AppImage": {
+      "sha256": "9d83d510929c533238ed1460476da3051dc73f5ead24ef9a4bc5693da2990f72",
+      "size": 82594296
     }
   }
 }
