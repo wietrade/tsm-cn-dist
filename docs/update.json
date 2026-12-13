@@ -6,7 +6,8 @@
   "notes": "自动更新清单迁移到独立发布仓库；下载与清单不再依赖源码仓库",
   "downloads": {
     "windows": "https://github.com/wietrade/tsm-cn-dist/releases/download/app-v1.4.21/TSM.CN.App_1.4.21_x64-setup.exe",
-    "macos": "https://github.com/wietrade/tsm-cn-dist/releases/download/app-v1.4.21/TSM.CN.App_1.4.21_aarch64.dmg"
+    "macos": "https://github.com/wietrade/tsm-cn-dist/releases/download/app-v1.4.21/TSM.CN.App_1.4.21_aarch64.dmg",
+    "linux": "https://github.com/wietrade/tsm-cn-dist/releases/download/app-v1.4.21/TSM.CN.App_1.4.21_amd64.AppImage"
   },
   "assets": {
     "TSM.CN.App_1.4.21_x64-setup.exe": {
@@ -16,6 +17,10 @@
     "TSM.CN.App_1.4.21_aarch64.dmg": {
       "sha256": "36af3e0a62bdb59ba66e8d370cbc1afa3598d6a74cc5b4a850a750a1e4bd2843",
       "size": 3274002
+    },
+    "TSM.CN.App_1.4.21_amd64.AppImage": {
+      "sha256": "dba19f848fc1e0a5f8ac2e3cd53a1779cecaedae26f777da102e2889672314e1",
+      "size": 82639352
     }
   }
 }
