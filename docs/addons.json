@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-12T07:29:00Z",
+  "generatedAt": "2026-12-15T13:39:01Z",
   "addons": [
     {
       "id": "TSM_CNScan",
       "title": "TSM CN 扫描 + 数据桥",
       "required": true,
-      "latest": "2.6.4",
+      "latest": "2.6.6",
       "minSupported": "1.0.0",
-      "downloadUrl": "https://github.com/wietrade/tsm-cn-dist/releases/download/addon-v2.6.4/TSM_CNScan-2.6.4.zip",
-      "sha256": "fb7bf8a6edfa3adcbe9914afbaa6ab26a7bddcb093c93354804ee235b854e132",
-      "size": 56397,
+      "downloadUrl": "https://github.com/wietrade/tsm-cn-dist/releases/download/addon-v2.6.6/TSM_CNScan-2.6.6.zip",
+      "sha256": "7601918533a13864edeb28044637abfe8ccf69cc656dbe083cef8dd504f3e8fe",
+      "size": 73438,
       "source": "github",
       "files": [
         {
@@ -81,6 +81,13 @@
           "sha256": "fb7bf8a6edfa3adcbe9914afbaa6ab26a7bddcb093c93354804ee235b854e132",
           "size": 56397,
           "url": "https://github.com/wietrade/tsm-cn-dist/releases/download/addon-v2.6.4/TSM_CNScan-2.6.4.zip"
+        },
+        {
+          "version": "2.6.6",
+          "file": "TSM_CNScan-2.6.6.zip",
+          "sha256": "7601918533a13864edeb28044637abfe8ccf69cc656dbe083cef8dd504f3e8fe",
+          "size": 73438,
+          "url": "https://github.com/wietrade/tsm-cn-dist/releases/download/addon-v2.6.6/TSM_CNScan-2.6.6.zip"
         }
       ]
     },
