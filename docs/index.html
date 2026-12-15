@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TradeSkillMaster 中文国服版（TSMCN）｜魔兽世界永续服拍卖行数据同步插件与桌面应用下载</title>
-<meta name="description" content="TradeSkillMaster 中文国服版（TSMCN）：为魔兽世界永续服国服补齐 TSM 拍卖行数据。官方 TSM 桌面应用不服务 Forever-CN，TSMCN 提供全量扫描插件、云端聚合与 AppData 自动下发、8 个拍卖行隔离、中文补丁、卖店/分解搜索数据与本地价格提示。免费下载 Windows / macOS / Linux 桌面应用和插件。">
+<meta name="description" content="TradeSkillMaster 中文国服版（TSMCN）：为魔兽世界永续服国服补齐 TSM 拍卖行数据。官方 TSM 桌面应用不服务 Forever-CN，TSMCN 提供全量扫描插件、云端聚合与 AppData 自动下发、8 个拍卖行隔离、桌面端自动应用中文与鼠标提示显示补丁、卖店/分解搜索数据与本地价格提示。免费下载 Windows / macOS / Linux 桌面应用和插件。">
 <meta name="keywords" content="TradeSkillMaster 中文版,TSM 中文国服版,TSMCN,TSM 国服,魔兽世界永续服,魔兽世界国服插件,拍卖行数据同步,AuctionDB,AppData,TSM 汉化,拍卖行扫描插件">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://www1.nowhub.org/">
@@ -25,7 +25,7 @@
   "alternateName": ["TSMCN", "TSM CN", "TradeSkillMaster 中文国服版", "TSM 国服版"],
   "applicationCategory": "GameApplication",
   "operatingSystem": "Windows, macOS, Linux",
-  "softwareVersion": "1.4.19",
+  "softwareVersion": "1.4.21",
   "url": "https://www1.nowhub.org/",
   "downloadUrl": "https://github.com/wietrade/tsm-cn-dist/releases/latest",
   "inLanguage": "zh-CN",
@@ -147,13 +147,13 @@
       <h1>TradeSkillMaster 中文国服版（TSMCN）
         <span class="sub">让官方 TSM 在国服永续服也有完整拍卖行价格与中文界面</span>
       </h1>
-      <p class="lead">官方 TradeSkillMaster 桌面应用不服务国服永续服（Forever-CN），TSM 里的 AuctionDB 价格、鼠标提示、卖店/分解搜索和拍卖操作都会缺少数据。TSMCN 由「全量扫描插件 + 桌面同步应用 + 自建聚合服务」组成，补齐国服永续服 8 个独立拍卖行的行情，并通过 TSM 官方 AppData 入口回灌给官方插件。</p>
+      <p class="lead">官方 TradeSkillMaster 桌面应用不服务国服永续服（Forever-CN），TSM 里的 AuctionDB 价格、鼠标提示、卖店/分解搜索和拍卖操作都会缺少数据。TSMCN 由「全量扫描插件 + 桌面同步应用 + 自建聚合服务」组成，补齐国服永续服 8 个独立拍卖行的行情，通过 TSM 官方 AppData 入口回灌给官方插件，并可由桌面端自动应用中文与鼠标提示显示补丁。</p>
       <div class="hero-actions">
         <a class="btn" id="dl-win" href="https://github.com/wietrade/tsm-cn-dist/releases/latest">下载 Windows 版</a>
         <a class="btn ghost" id="dl-addon" href="https://github.com/wietrade/tsm-cn-dist/releases/latest">下载插件包</a>
         <a class="btn ghost" href="#install">查看安装步骤</a>
       </div>
-      <p class="note"><strong>推荐下载桌面应用：</strong>自动识别游戏目录、安装并更新插件、自动上传扫描与同步行情；也可以单独下载插件包手动安装。</p>
+      <p class="note"><strong>推荐下载桌面应用：</strong>自动识别游戏目录、安装并更新插件、自动上传扫描与同步行情，并自动为官方 TSM 应用中文/鼠标提示显示补丁；也可以单独下载插件包手动安装。</p>
       <div class="versions">
         <span class="pill">桌面应用 <b id="app-ver">v—</b></span>
         <span class="pill">TSMCN 插件 <b id="addon-ver">v—</b></span>
@@ -165,7 +165,7 @@
     <section id="download">
       <div class="download-box">
         <h2>下载 TSMCN（TradeSkillMaster 中文国服版）</h2>
-        <p>选择你的平台下载桌面应用；应用会自动帮你装好游戏内插件。需要已安装官方 <strong>TradeSkillMaster 4.15+</strong> 主插件。</p>
+        <p>选择你的平台下载桌面应用；应用会自动帮你装好游戏内插件，并自动对官方 <strong>TradeSkillMaster 4.15+</strong> 应用中文/显示补丁（可在设置里关闭）。</p>
         <div class="row">
           <a class="btn" id="dl-win-2" href="https://github.com/wietrade/tsm-cn-dist/releases/latest">Windows 安装包</a>
           <a class="btn ghost" id="dl-mac" href="https://github.com/wietrade/tsm-cn-dist/releases/latest">macOS (Apple Silicon)</a>
@@ -190,7 +190,7 @@
           <li><b>卖店价 / 分解搜索报错：</b>TSM 要求服务器级 AuctionDB 数据在 12 小时内，否则提示「未找到近期AuctionDB扫描数据」。</li>
           <li><b>没有官方扫描入口：</b>永续服没有可用的官方全量扫描按钮，无法自行生成 TSM 的价格数据。</li>
         </ul>
-        <p style="margin-top:14px">TSMCN 用自己的方式补齐这条链路：<strong>游戏内插件扫描 → 桌面应用上传 → 自建服务端聚合 → 写入 <code>TSM_CN_Data\AppData.lua</code> → 官方 TSM 读取</strong>。不依赖任何官方国服接口，也不需要修改官方 TSM 插件本体。</p>
+        <p style="margin-top:14px">TSMCN 用自己的方式补齐这条链路：<strong>游戏内插件扫描 → 桌面应用上传 → 自建服务端聚合 → 写入 <code>TSM_CN_Data\AppData.lua</code> → 官方 TSM 读取</strong>。不依赖任何官方国服接口；数据链路无需修改官方 TSM 本体，桌面应用另外提供可关闭的中文/鼠标提示显示补丁，只在玩家本机自动应用。</p>
       </div>
     </section>
 
@@ -236,12 +236,17 @@
             <tr>
               <td><strong>鼠标提示价格</strong></td>
               <td class="no">官方 AuctionDB 无数据</td>
-              <td class="yes">显示 TSM 聚合价，并额外显示 TSM-CN 本地最低价与在售数量（纯本地、不联网）</td>
+              <td class="yes">显示 TSM 云端聚合价（标注单价、<code>单价 × 数量 = 总价</code>、统一金币/银币/铜币图标），并在云端区块下方额外显示 TSM-CN 本地最低单价与在售数量（纯本地、不联网）</td>
             </tr>
             <tr>
-              <td><strong>简体中文界面</strong></td>
-              <td class="no">部分条目仍为英文</td>
-              <td class="yes">附带 TSM 简体中文补丁（Locale 文案 + 操作界面类型名）</td>
+              <td><strong>简体中文与显示补丁</strong></td>
+              <td class="no">部分条目仍为英文；鼠标提示格式与国服常用习惯不一致</td>
+              <td class="yes">桌面端自动应用：中文标题（<code>TSM信息(单价)</code> / <code>TSM云端(单价)</code>）、<code>NPC回收价格</code>、金额图标统一、时间绿色、本地单价插入位置等；默认开启，可在设置关闭</td>
+            </tr>
+            <tr>
+              <td><strong>中文补丁自动维护</strong></td>
+              <td class="no">无</td>
+              <td class="yes">安装/更新 TSM 后自动重新打补丁；只在本机修改，要求原文唯一匹配，备份原文件，TSM 版本不匹配时跳过并记录日志</td>
             </tr>
             <tr>
               <td><strong>游戏内扫描界面</strong></td>
@@ -292,7 +297,7 @@
           <div class="feature">
             <div class="ico">5</div>
             <h3>中文界面与轻量扫描</h3>
-            <p>插件自带 TSM 简体中文补丁，拍卖行内提供 TSMCN 扫描标签、进度条和扫描完成重载提示，全量扫描全区 15 分钟共享冷却。</p>
+            <p>桌面端自动应用 TSM 简体中文与鼠标提示显示补丁（无需安装 Node，可关闭）；插件在拍卖行内提供 TSMCN 扫描标签、进度条和扫描完成重载提示，全量扫描全区 15 分钟共享冷却。</p>
           </div>
         </div>
       </div>
@@ -304,7 +309,7 @@
         <div class="steps">
           <div class="step">
             <h3>安装官方 TSM 与 TSMCN 应用</h3>
-            <p>先安装官方 TradeSkillMaster（4.15+），再下载并安装本页的 TSM CN 桌面应用。应用会扫描你的游戏目录，自动安装或更新 TSMCN 插件。</p>
+            <p>先安装官方 TradeSkillMaster（4.15+），再下载并安装本页的 TSM CN 桌面应用。应用会扫描你的游戏目录，自动安装或更新 TSMCN 插件，并自动应用 TSM 中文/显示补丁。</p>
           </div>
           <div class="step">
             <h3>游戏内全量扫描</h3>
@@ -325,6 +330,10 @@
       <details open>
         <summary>TSMCN 是官方 TradeSkillMaster 吗？需要先安装官方 TSM 吗？</summary>
         <p>TSMCN（TradeSkillMaster 中文国服版）是本项目自建的国服数据同步与增强套件，不是 TSM 官方产品。使用前需要安装官方 TradeSkillMaster 4.15+ 主插件；TSMCN 负责提供国服永续服的拍卖行数据、插件扫描界面和中文补丁。</p>
+      </details>
+      <details>
+        <summary>桌面应用会自动修改官方 TSM 吗？</summary>
+        <p>会，但只修改本机已安装的官方 TSM 显示层：默认自动应用简体中文文案、中文标题、统一金额图标、鼠标提示数量/时间格式，并把 TSM-CN 本地价格插在云端数据下方。该功能可在「游戏设置」里关闭（配置项 <code>auto_patch_tsm</code>），不需要安装 Node，也不会分发修改后的 TSM 整包。每处改动都要求原文唯一匹配并备份原文件；TSM 更新后若某处结构变化，会跳过该处并记录日志，不会写坏文件。</p>
       </details>
       <details>
         <summary>只下载插件包、不装桌面应用可以用吗？</summary>
@@ -355,7 +364,7 @@
       <a href="https://wietrade.github.io/tsm-cn-dist/">GitHub Pages：wietrade.github.io/tsm-cn-dist</a>
       <a id="gh" href="https://github.com/wietrade/tsm-cn-dist/releases" target="_blank" rel="noopener">GitHub Releases</a>
     </div>
-    <p class="small">TradeSkillMaster 为第三方插件，版权归 TradeSkillMaster LLC 所有。本项目为独立的数据同步与增强方案，不包含且不分发官方 TradeSkillMaster 插件本体。TSMCN 插件与桌面应用由本项目维护，遵循对应开源许可证。</p>
+    <p class="small">TradeSkillMaster 为第三方插件，版权归 TradeSkillMaster LLC 所有。本项目为独立的数据同步与增强方案，不包含且不分发官方 TradeSkillMaster 插件本体；桌面应用的中文/显示补丁仅在玩家本机按需应用并保留原文件备份。TSMCN 插件与桌面应用由本项目维护，遵循对应开源许可证。</p>
   </footer>
 </div>
 
