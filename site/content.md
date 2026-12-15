@@ -211,6 +211,14 @@ TSMCN（TradeSkillMaster 中文国服版）是本项目自建的国服数据同�
 
 <details>
 
+<summary>如何关闭自动应用的 TSM 补丁？</summary>
+
+打开桌面应用的「游戏设置」页，取消勾选「自动应用 TSM 中文/显示补丁」即可。已经打过的补丁不会自动还原；如需还原，可执行 `node addon\patches\tsm-zhcn\apply.js --addons "<AddOns 目录>" --restore`，或从 TSM 原文件备份 `Locale/zhCN.lua.orig`、`*.orig-tsm-cn` 恢复。
+
+</details>
+
+<details>
+
 <summary>只下载插件包、不装桌面应用可以用吗？</summary>
 
 可以。插件内置「本地兜底」：没装桌面应用或本服没有云端行情时，插件会在登录/重载时把最近一次全量扫描的行情直接喂给 TSM，鼠标提示和卖店/分解搜索都有数据。但行情只来自你自己的扫描，无法获得云端聚合与其他玩家贡献的数据。推荐使用桌面应用获得完整自动同步体验。
